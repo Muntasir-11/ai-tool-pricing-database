@@ -6,7 +6,7 @@ Open, source-linked pricing data for AI tools, maintained by [AI Hustle World](h
 
 Most AI pricing comparisons are screenshots of a pricing page on the day someone wrote the article. This dataset is built the other way around: every row carries the URL it came from and the date it was last checked, and anything the vendor does not publish clearly is left blank instead of guessed.
 
-**Status:** v0.2.0 (2026-12-19), with 807 rows across 110 tools (112 product names, because Intercom's helpdesk, Fin AI Agent and Fin Voice count as one tool). The first release, v0.1.0 (2026-09-24), had 90 rows across 8 tools; Tidio and Murf were added on 2026-10-03, and 100 more tools on 2026-10-18 and 2026-10-19. The 90 rows carried over from v0.1.0 were last verified on 2026-09-24 and pass the 90-day freshness limit on 2026-12-23, so check each row's `verified_date` before you rely on it. Rows were read from each vendor's own pricing page by an AI assistant and run through automated checks; they were not hand-checked by a person one by one. Read [METHODOLOGY.md](METHODOLOGY.md) before relying on any figure.
+**Status:** v0.2.0 (2026-12-19), with 851 rows across 110 tools (112 product names, because Intercom's helpdesk, Fin AI Agent and Fin Voice count as one tool). The first release, v0.1.0 (2026-09-24), had 90 rows across 8 tools; Tidio and Murf were added on 2026-10-03, and 100 more tools on 2026-10-18 and 2026-10-19. The 90 rows carried over from v0.1.0 were re-checked on 2026-12-19: 45 matched their vendor page and now carry that date, and 45 were marked `stale`, with 44 new rows added for the changed plans (including one new Captions add-on). Check each row's `verified_date` before you rely on it. Rows were read from each vendor's own pricing page by an AI assistant and run through automated checks; they were not hand-checked by a person one by one. Read [METHODOLOGY.md](METHODOLOGY.md) before relying on any figure.
 
 **Correction, 2026-10-27:** 255 rows from two batches had a `verified_date` of 2026-10-20 or 2026-10-21, but both batches were committed on the morning of 2026-10-19 (Bangladesh time, UTC+6), before those dates. Their `verified_date` now reads 2026-10-19. No prices or other fields changed.
 
@@ -35,11 +35,11 @@ Most AI pricing comparisons are screenshots of a pricing page on the day someone
 | ElevenLabs (Creative plans) | <https://elevenlabs.io/pricing> | 12 | [ElevenLabs (affiliate link)](https://try.elevenlabs.io/yh2xrua7zq9x) |
 | OpusClip | <https://www.opus.pro/pricing> | 5 | none |
 | Descript | <https://www.descript.com/pricing> | 8 | none |
-| AdCreative.ai | <https://www.adcreative.ai/#new-pricing-section> | 30 | [AdCreative.ai (affiliate link)](https://free-trial.adcreative.ai/w3gpiv0v8iiw) |
+| AdCreative.ai | <https://www.adcreative.ai/next-level> | 60 | [AdCreative.ai (affiliate link)](https://free-trial.adcreative.ai/w3gpiv0v8iiw) |
 | Intercom helpdesk and Fin AI Agent | <https://www.intercom.com/pricing> | 9 | none |
-| Captions | <https://captions.ai/pricing> | 8 | none |
-| Chatbase | <https://www.chatbase.co/pricing> | 9 | [Chatbase (affiliate link)](https://link.chatbase.co/muntasir-ahmad-chowdhury) |
-| Weav | <https://weav.com/pricing> | 9 | [Weav (affiliate link)](https://go.weav.com/muntasir-ahmad-chowdhury) |
+| Captions | <https://captions.ai/pricing> | 11 | none |
+| Chatbase | <https://www.chatbase.com/pricing> | 13 | [Chatbase (affiliate link)](https://link.chatbase.co/muntasir-ahmad-chowdhury) |
+| Weav | <https://weav.com/pricing> | 16 | [Weav (affiliate link)](https://go.weav.com/muntasir-ahmad-chowdhury) |
 | Tidio | <https://www.tidio.com/pricing/> | 11 | [Tidio (affiliate link)](https://affiliate.tidio.com/2ll7vttz9s4o) |
 | Murf (Studio plans) | <https://murf.ai/pricing> | 6 | [Murf (affiliate link)](https://get.murf.ai/0k1qozd4inx6) |
 | Adobe Express | <https://www.adobe.com/express/pricing> | 5 | none |
