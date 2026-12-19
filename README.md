@@ -6,7 +6,7 @@ Open, source-linked pricing data for AI tools, maintained by [AI Hustle World](h
 
 Most AI pricing comparisons are screenshots of a pricing page on the day someone wrote the article. This dataset is built the other way around: every row carries the URL it came from and the date it was last checked, and anything the vendor does not publish clearly is left blank instead of guessed.
 
-**Status:** first release, v0.1.0 (2026-09-24), with 90 rows across 8 tools. The `main` branch has grown since then: Tidio and Murf were added on 2026-10-03, 100 more tools were added on 2026-10-18 and 2026-10-19, so it now has 807 rows across 110 tools (112 product names, because Intercom's helpdesk, Fin AI Agent and Fin Voice count as one tool, as in v0.1.0). These will be part of the next release. Rows were read from each vendor's own pricing page by an AI assistant and run through automated checks; they were not hand-checked by a person one by one. Read [METHODOLOGY.md](METHODOLOGY.md) before relying on any figure.
+**Status:** v0.2.0 (2026-12-19), with 807 rows across 110 tools (112 product names, because Intercom's helpdesk, Fin AI Agent and Fin Voice count as one tool). The first release, v0.1.0 (2026-09-24), had 90 rows across 8 tools; Tidio and Murf were added on 2026-10-03, and 100 more tools on 2026-10-18 and 2026-10-19. The 90 rows carried over from v0.1.0 were last verified on 2026-09-24 and pass the 90-day freshness limit on 2026-12-23, so check each row's `verified_date` before you rely on it. Rows were read from each vendor's own pricing page by an AI assistant and run through automated checks; they were not hand-checked by a person one by one. Read [METHODOLOGY.md](METHODOLOGY.md) before relying on any figure.
 
 **Correction, 2026-10-27:** 255 rows from two batches had a `verified_date` of 2026-10-20 or 2026-10-21, but both batches were committed on the morning of 2026-10-19 (Bangladesh time, UTC+6), before those dates. Their `verified_date` now reads 2026-10-19. No prices or other fields changed.
 
@@ -26,7 +26,7 @@ Most AI pricing comparisons are screenshots of a pricing page on the day someone
 | [`CITATION.cff`](CITATION.cff) | Machine-readable citation details (GitHub shows a "Cite this repository" button from this file). |
 | [`LICENSE`](LICENSE) | CC BY 4.0 (the official legal text). |
 
-## Tools covered in v0.1.0
+## Tools covered
 
 **Affiliate disclosure:** the links in the last column are affiliate links. If you sign up through one, AI Hustle World may earn a commission at no extra cost to you. They do not change what a row says: every price is read from the vendor's own page in the Source page column, and the affiliate links are kept out of the data file.
 
@@ -143,7 +143,7 @@ Most AI pricing comparisons are screenshots of a pricing page on the day someone
 | Vizard | <https://vizard.ai/pricing> | 6 | none |
 | Windsurf | <https://devin.ai/pricing> | 5 | none |
 
-The first release follows the tools AI Hustle World has already written about. That is why the affiliate column exists: see [section 6 of the methodology](METHODOLOGY.md#6-independence). Tidio and Murf were added on 2026-10-03, 100 more tools on 2026-10-18 and 2026-10-19, after the v0.1.0 release. Every tool in this table is covered in at least one AI Hustle World article.
+The dataset follows the tools AI Hustle World has already written about. That is why the affiliate column exists: see [section 6 of the methodology](METHODOLOGY.md#6-independence). v0.1.0 covered the first 8 tools; Tidio and Murf were added on 2026-10-03, and 100 more tools on 2026-10-18 and 2026-10-19, all part of v0.2.0. Every tool in this table is covered in at least one AI Hustle World article.
 
 ## Reading a row
 
@@ -171,7 +171,7 @@ The data is released under [CC BY 4.0](LICENSE): you may copy, share and build o
 
 Use the "Cite this repository" button on GitHub for a formatted citation.
 
-Each release is archived on Zenodo. To cite the dataset in general, use DOI [10.5281/zenodo.23054247](https://doi.org/10.5281/zenodo.23054247), which always resolves to the latest version. To cite the exact data you used, use that release's own DOI; v0.1.0 is [10.5281/zenodo.23054248](https://doi.org/10.5281/zenodo.23054248).
+Each release is archived on Zenodo. To cite the dataset in general, use DOI [10.5281/zenodo.23054247](https://doi.org/10.5281/zenodo.23054247), which always resolves to the latest version. To cite the exact data you used, use that release's own DOI; v0.1.0 is [10.5281/zenodo.23054248](https://doi.org/10.5281/zenodo.23054248). The v0.2.0 DOI is added here once Zenodo archives that release.
 
 ## Reporting a problem
 

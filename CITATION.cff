@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below and check the verified_date of each row you use."
 title: "AI Tool Pricing Database"
 type: dataset
-version: "0.1.0"
-date-released: "2026-09-24"
+version: "0.2.0"
+date-released: "2026-12-19"
 authors:
   - family-names: "Chowdhury"
     given-names: "Muntasir Ahmad"
