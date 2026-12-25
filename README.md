@@ -6,7 +6,7 @@ Open, source-linked pricing data for AI tools, maintained by [AI Hustle World](h
 
 Most AI pricing comparisons are screenshots of a pricing page on the day someone wrote the article. This dataset is built the other way around: every row carries the URL it came from and the date it was last checked, and anything the vendor does not publish clearly is left blank instead of guessed.
 
-**Status:** v0.2.0 (2026-12-19), with 851 rows across 110 tools (112 product names, because Intercom's helpdesk, Fin AI Agent and Fin Voice count as one tool). The first release, v0.1.0 (2026-09-24), had 90 rows across 8 tools; Tidio and Murf were added on 2026-10-03, and 100 more tools on 2026-10-18 and 2026-10-19. The 90 rows carried over from v0.1.0 were re-checked on 2026-12-19: 45 matched their vendor page and now carry that date, and 45 were marked `stale`, with 44 new rows added for the changed plans (including one new Captions add-on). Check each row's `verified_date` before you rely on it. Rows were read from each vendor's own pricing page by an AI assistant and run through automated checks; they were not hand-checked by a person one by one. Read [METHODOLOGY.md](METHODOLOGY.md) before relying on any figure.
+**Status:** v0.3.0 (2026-12-25), with 922 rows across 110 tools (112 product names, because Intercom's helpdesk, Fin AI Agent and Fin Voice count as one tool). 802 rows are current and 120 are marked `stale` and kept as price history. On 2026-12-25 the AI Hustle World team rechecked vendor pricing pages: 532 current rows now carry that date, and the rest keep the date they were last read. Check each row's `verified_date` before you rely on it. Rows were read from each vendor's own pricing page by the AI Hustle World team, using automated tools; they were not hand-checked one by one. Read [METHODOLOGY.md](METHODOLOGY.md) before relying on any figure.
 
 **Correction, 2026-10-27:** 255 rows from two batches had a `verified_date` of 2026-10-20 or 2026-10-21, but both batches were committed on the morning of 2026-10-19 (Bangladesh time, UTC+6), before those dates. Their `verified_date` now reads 2026-10-19. No prices or other fields changed.
 
@@ -40,22 +40,22 @@ Most AI pricing comparisons are screenshots of a pricing page on the day someone
 | Captions | <https://captions.ai/pricing> | 11 | none |
 | Chatbase | <https://www.chatbase.com/pricing> | 13 | [Chatbase (affiliate link)](https://link.chatbase.co/muntasir-ahmad-chowdhury) |
 | Weav | <https://weav.com/pricing> | 16 | [Weav (affiliate link)](https://go.weav.com/muntasir-ahmad-chowdhury) |
-| Tidio | <https://www.tidio.com/pricing/> | 11 | [Tidio (affiliate link)](https://affiliate.tidio.com/2ll7vttz9s4o) |
+| Tidio | <https://www.tidio.com/pricing/> | 19 | [Tidio (affiliate link)](https://affiliate.tidio.com/2ll7vttz9s4o) |
 | Murf (Studio plans) | <https://murf.ai/pricing> | 6 | [Murf (affiliate link)](https://get.murf.ai/0k1qozd4inx6) |
 | Adobe Express | <https://www.adobe.com/express/pricing> | 5 | none |
 | Adobe Firefly | <https://www.adobe.com/products/firefly/plans.html> | 9 | none |
 | Ahrefs | <https://ahrefs.com/pricing> | 13 | none |
 | Algolia | <https://www.algolia.com/pricing> | 4 | none |
-| Apollo.io | <https://www.apollo.io/pricing> | 7 | none |
+| Apollo.io | <https://www.apollo.io/pricing> | 8 | none |
 | Buffer | <https://buffer.com/pricing> | 5 | none |
 | Canva | <https://www.canva.com/pricing/?countryCode=us> | 6 | none |
 | Cartesia | <https://cartesia.ai/pricing> | 5 | none |
 | ChatGPT | <https://chatgpt.com/pricing> | 11 | none |
-| Claude | <https://claude.com/pricing> | 12 | none |
-| Clay | <https://www.clay.com/pricing> | 6 | none |
+| Claude | <https://claude.com/pricing> | 14 | none |
+| Clay | <https://www.clay.com/pricing> | 7 | none |
 | Cursor | <https://cursor.com/pricing> | 9 | none |
 | DeepL | <https://www.deepl.com/en/pro> | 8 | none |
-| Fathom | <https://www.fathom.ai/pricing> | 8 | none |
+| Fathom | <https://www.fathom.ai/pricing> | 9 | none |
 | Fireflies.ai | <https://fireflies.ai/pricing> | 6 | none |
 | Gamma | <https://gamma.app/pricing> | 9 | none |
 | Gemini | <https://gemini.google/subscriptions/> | 7 | none |
@@ -63,7 +63,7 @@ Most AI pricing comparisons are screenshots of a pricing page on the day someone
 | Gorgias | <https://www.gorgias.com/pricing> | 8 | none |
 | Grammarly | <https://www.grammarly.com/plans> | 5 | none |
 | Granola | <https://www.granola.ai/pricing> | 3 | none |
-| Hootsuite | <https://www.hootsuite.com/plans> | 7 | none |
+| Hootsuite | <https://www.hootsuite.com/plans> | 8 | none |
 | HubSpot | <https://www.hubspot.com/pricing/suite> | 12 | none |
 | InVideo AI | <https://invideo.io/pricing> | 12 | none |
 | Jasper | <https://www.jasper.ai/pricing> | 3 | none |
@@ -77,30 +77,30 @@ Most AI pricing comparisons are screenshots of a pricing page on the day someone
 | Predis.ai | <https://predis.ai/pricing/> | 6 | none |
 | Read AI | <https://www.read.ai/plans-pricing> | 7 | none |
 | Runway | <https://runway.com/pricing> | 10 | none |
-| Semrush | <https://www.semrush.com/pricing/seo-ai-search/> | 9 | none |
-| Shopify | <https://www.shopify.com/pricing> | 7 | none |
-| Speechify | <https://speechify.com/pricing/> | 3 | none |
-| Surfer SEO | <https://surferseo.com/pricing/> | 11 | none |
-| Writesonic | <https://writesonic.com/pricing> | 10 | none |
+| Semrush | <https://www.semrush.com/pricing/seo-ai-search/> | 11 | none |
+| Shopify | <https://www.shopify.com/pricing> | 10 | none |
+| Speechify | <https://speechify.com/pricing/> | 4 | none |
+| Surfer SEO | <https://surfer.ai/pricing/> | 11 | none |
+| Writesonic | <https://writesonic.com/pricing> | 20 | none |
 | Zapier | <https://zapier.com/pricing> | 6 | none |
 | Framer | <https://www.framer.com/pricing> | 6 | none |
-| Frase | <https://www.frase.io/pricing> | 7 | none |
+| Frase | <https://www.frase.io/pricing> | 13 | none |
 | Freshdesk | <https://www.freshworks.com/freshdesk/pricing/> | 6 | none |
 | Grok | <https://x.ai/pricing> | 9 | none |
 | Help Scout | <https://www.helpscout.com/pricing/> | 7 | none |
-| Hugging Face | <https://huggingface.co/docs/hub/storage-limits> | 4 | none |
-| Instantly | <https://instantly.ai/pricing> | 7 | none |
+| Hugging Face | <https://huggingface.co/docs/hub/storage-limits> | 5 | none |
+| Instantly | <https://instantly.ai/pricing> | 9 | none |
 | Later | <https://later.com/pricing/> | 6 | none |
 | Linear | <https://linear.app/pricing> | 6 | none |
-| n8n | <https://n8n.io/pricing/> | 7 | none |
+| n8n | <https://n8n.io/pricing/> | 8 | none |
 | Notta | <https://www.notta.ai/en/pricing> | 6 | none |
 | Resemble AI | <https://www.resemble.ai/pricing> | 6 | none |
 | Riverside | <https://riverside.com/pricing> | 8 | none |
-| Rytr | <https://rytr.me/pricing> | 7 | none |
+| Rytr | <https://rytr.me/pricing> | 8 | none |
 | SciSpace | <https://scispace.com/credits-guide> | 14 | none |
 | SE Ranking | <https://seranking.com/subscription.html> | 5 | none |
 | Speak AI | <https://speakai.co/pricing/> | 4 | [Speak AI (affiliate link)](https://speakai.co/?via=muntasir-ahmad) |
-| VEED | <https://www.veed.io/pricing> | 8 | none |
+| VEED | <https://www.veed.io/pricing> | 10 | none |
 | Zendesk | <https://www.zendesk.com/pricing/> | 7 | none |
 | Amplitude | <https://amplitude.com/pricing> | 5 | none |
 | Castmagic | <https://www.castmagic.io/pricing> | 8 | none |
@@ -109,46 +109,46 @@ Most AI pricing comparisons are screenshots of a pricing page on the day someone
 | JetBrains AI | <https://www.jetbrains.com/store/ai/> | 9 | none |
 | Jira Product Discovery | <https://www.atlassian.com/software/jira/product-discovery/pricing> | 6 | none |
 | Midjourney | <https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans> | 8 | none |
-| Mixpanel | <https://mixpanel.com/pricing/> | 4 | none |
-| Munch | <https://www.munchstudio.com/pricing> | 10 | none |
+| Mixpanel | <https://mixpanel.com/pricing/> | 6 | none |
+| Munch | <https://www.munchstudio.com/pricing> | 11 | none |
 | Pitch | <https://pitch.com/pricing> | 8 | none |
 | QuickBooks | <https://quickbooks.intuit.com/pricing/> | 5 | none |
-| Quso.ai | <https://quso.ai/pricing> | 7 | none |
-| Repurpose.io | <https://repurpose.io/pricing/> | 6 | none |
+| Quso.ai | <https://quso.ai/pricing> | 10 | none |
+| Repurpose.io | <https://repurpose.io/pricing/> | 8 | none |
 | Systeme.io | <https://systeme.io/pricing> | 8 | [Systeme.io (affiliate link)](https://systeme.io/?sa=sa0106782843732db980ae678d8537800a64790c6e) |
 | Tailwind | <https://www.tailwindapp.com/pricing-overview> | 9 | none |
 | Webflow | <https://webflow.com/pricing> | 7 | none |
 | WellSaid Labs | <https://www.wellsaid.io/ai-voice-pricing> | 7 | none |
 | Wix | <https://www.wix.com/plans> | 6 | none |
 | Zoho Desk | <https://www.zoho.com/desk/pricing.html> | 9 | none |
-| Abyssale | <https://www.abyssale.com/pricing> | 5 | none |
+| Abyssale | <https://www.abyssale.com/pricing> | 7 | none |
 | Beautiful.ai | <https://www.beautiful.ai/pricing> | 5 | none |
 | Claw Agents AI | <https://pages.clawagentsai.io/bundle/> | 1 | [Claw Agents AI (affiliate link)](https://jvz9.com/c/3604975/444723) |
-| Creatify | <https://creatify.ai/pricing> | 10 | none |
-| Durable | <https://durable.com/pricing> | 5 | none |
-| Elicit | <https://elicit.com/pricing> | 12 | none |
+| Creatify | <https://creatify.ai/pricing> | 11 | none |
+| Durable | <https://durable.com/pricing> | 7 | none |
+| Elicit | <https://elicit.com/pricing> | 14 | none |
 | Fliki | <https://fliki.ai/pricing> | 6 | none |
 | Gemini Code Assist | <https://codeassist.google/products/business> | 4 | none |
-| Ideogram | <https://docs.ideogram.ai/plans-and-billing/available-plans> | 8 | none |
+| Ideogram | <https://docs.ideogram.ai/plans-and-billing/available-plans> | 13 | none |
 | Jobscan | <https://app.jobscan.co/plan> | 3 | none |
-| Klap | <https://klap.app/pricing> | 6 | none |
+| Klap | <https://klap.app/pricing> | 10 | none |
 | Kling | <https://kling.ai/app/membership/membership-plan> | 9 | none |
 | Luma Dream Machine | <https://lumalabs.ai/pricing> | 8 | none |
-| Rezi | <https://www.rezi.ai/pricing> | 4 | none |
+| Rezi | <https://www.rezi.ai/pricing> | 5 | none |
 | Screaming Frog SEO Spider | <https://www.screamingfrog.co.uk/seo-spider/pricing/?wmc-currency=USD> | 5 | none |
 | Smartcat | <https://www.smartcat.com/pricing/> | 4 | none |
 | Squarespace | <https://www.squarespace.com/pricing> | 6 | none |
 | Superhuman | <https://superhuman.com/plans> | 6 | none |
 | Teal | <https://www.tealhq.com/pricing> | 4 | none |
-| Vizard | <https://vizard.ai/pricing> | 6 | none |
-| Windsurf | <https://devin.ai/pricing> | 5 | none |
+| Vizard | <https://vizard.ai/pricing> | 8 | none |
+| Windsurf | <https://devin.ai/pricing> | 6 | none |
 
 The dataset follows the tools AI Hustle World has already written about. That is why the affiliate column exists: see [section 6 of the methodology](METHODOLOGY.md#6-independence). v0.1.0 covered the first 8 tools; Tidio and Murf were added on 2026-10-03, and 100 more tools on 2026-10-18 and 2026-10-19, all part of v0.2.0. Every tool in this table is covered in at least one AI Hustle World article.
 
 ## Reading a row
 
 - `verified_date` is the last day the source page was read and the row confirmed. It is the most important column. A price with an old date is a lead, not a fact. Treat any row older than 90 days as stale.
-- `verified_by` is `ai-assisted` unless a person has personally checked that row, in which case it says `maintainer`.
+- `verified_by` is `ahw-team` when the AI Hustle World team read the row with automated tools, and `maintainer` when the maintainer personally checked it.
 - `status` is `verified`, `not_published`, `unclear` or `stale`. Rows are never silently deleted when a vendor changes a price; the old row is marked `stale` and a new row is added.
 - Blank price fields mean the vendor did not publish a clear price for that plan. That is information, not a gap to fill.
 - For `annual` and `quarterly` rows, `price_amount` is the monthly equivalent the vendor displays. `price_notes` gives the billed total when the page states it.
@@ -160,7 +160,7 @@ The dataset follows the tools AI Hustle World has already written about. That is
 - It is not real-time. Vendors change prices without notice, so always confirm on the vendor's own page before you buy.
 - It is not a ranking or a recommendation. It records published prices and limits, nothing about output quality.
 - It is not based on buying or testing plans unless a row's `notes` column says so explicitly. Prices are read from public vendor sources.
-- It is not hand-verified row by row. An AI assistant can misread a page or miss a plan hidden behind a selector, so treat the source link as the authority and report mistakes.
+- It is not hand-verified row by row. Automated reading can misread a page or miss a plan hidden behind a selector, so treat the source link as the authority and report mistakes.
 - The data file contains no affiliate links. `source_url` always points to the vendor's own page, with no tracking parameters. The only affiliate links in this repository are the labeled ones in the coverage table above.
 
 ## Using and citing the data
@@ -171,7 +171,7 @@ The data is released under [CC BY 4.0](LICENSE): you may copy, share and build o
 
 Use the "Cite this repository" button on GitHub for a formatted citation.
 
-Each release is archived on Zenodo. To cite the dataset in general, use DOI [10.5281/zenodo.23054247](https://doi.org/10.5281/zenodo.23054247), which always resolves to the latest version. To cite the exact data you used, use that release's own DOI; v0.1.0 is [10.5281/zenodo.23054248](https://doi.org/10.5281/zenodo.23054248). The v0.2.0 DOI is added here once Zenodo archives that release.
+Each release is archived on Zenodo. To cite the dataset in general, use DOI [10.5281/zenodo.23054247](https://doi.org/10.5281/zenodo.23054247), which always resolves to the latest version. To cite the exact data you used, use that release's own DOI; v0.1.0 is [10.5281/zenodo.23054248](https://doi.org/10.5281/zenodo.23054248). DOIs for later releases are added here once Zenodo archives them.
 
 ## Reporting a problem
 

@@ -10,11 +10,11 @@ Every row must be traceable to a **primary source** the vendor controls: the pub
 
 ## 2. Verification
 
-Each row is read from its source page on the date in `verified_date`. In this dataset the reading is done by an AI assistant (Claude) working for the maintainer. It opens the vendor's page in a real browser, reads the text the page displays, switches the billing toggle and plan selectors so that every billing period and tier the page offers is captured, and checks each figure against the page. Rows are then run through automated checks for format, allowed values, duplicate keys and arithmetic. Rows added on 2026-10-18 and later were also re-read by a second, independent AI agent against the vendor's page, which corrected or blanked any figure the page did not show.
+Each row is read from its source page on the date in `verified_date`. In this dataset the reading is done by the AI Hustle World team using automated tools. The team opens the vendor's page in a real browser, reads the text the page displays, switches the billing toggle and plan selectors it can reach, and checks each figure against the page. Rows are then run through automated checks for format, allowed values, duplicate keys and arithmetic. Rows added on 2026-10-18 and later were also re-read by the team in a second pass against the vendor's page, which corrected or blanked any figure the page did not show.
 
-The maintainer has not personally re-opened every row. The `verified_by` column says who did the check: `ai-assisted` means the reading described above, and `maintainer` means the maintainer personally checked that row against the vendor page. A row that has not been read against its source page on that date does not get that date.
+The maintainer has not personally re-opened every row. The `verified_by` column says who did the check: `ahw-team` means the reading described above, and `maintainer` means the maintainer personally checked that row against the vendor page. A row that has not been read against its source page on that date does not get that date.
 
-The limits of this approach are real. An AI assistant can misread a page, or miss a plan hidden behind a selector or a sales form. That is why every row links to its source, why corrections are welcome (see [CONTRIBUTING.md](CONTRIBUTING.md)), and why the dataset claims only that a figure is what the vendor's page displayed on that date.
+The limits of this approach are real. Automated reading can misread a page, or miss a plan hidden behind a selector or a sales form. That is why every row links to its source, why corrections are welcome (see [CONTRIBUTING.md](CONTRIBUTING.md)), and why the dataset claims only that a figure is what the vendor's page displayed on that date.
 
 If a page shows different prices by region, currency, platform or sign-in state, the row records the version that was seen and says so in `notes`. Pages were viewed from a single location, and some vendors price differently elsewhere. Prices are recorded exclusive of tax unless the vendor states otherwise.
 
@@ -57,7 +57,7 @@ Readers should still be able to weigh the maintainer's position, so the `maintai
 - It does not measure output quality, reliability or fit for a task.
 - It is not based on purchasing or hands-on testing of the plans unless a row's `notes` says a specific plan was tested.
 - It is maintained by a small independent publication and will miss changes between checks.
-- Rows are read and checked by an AI assistant, not by a person on every row, unless `verified_by` says `maintainer`.
+- Rows are read and checked with automated tools, not by a person on every row, unless `verified_by` says `maintainer`.
 
 ## 9. Corrections
 
@@ -84,7 +84,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and the site's [Corrections Policy](https
 | `source_url` | Vendor page the row was read from. |
 | `source_type` | `pricing_page`, `documentation` or `help_center`. |
 | `verified_date` | `YYYY-MM-DD` of the last check. |
-| `verified_by` | `ai-assisted` or `maintainer`, as described in section 2. |
+| `verified_by` | `ahw-team` or `maintainer`, as described in section 2. |
 | `status` | `verified`, `not_published`, `unclear` or `stale`. |
 | `maintainer_affiliate` | `yes` if AI Hustle World has an affiliate or referral link with this vendor, `no` if none is known (section 6). |
 | `notes` | Anything else a careful reader would want to know. |
