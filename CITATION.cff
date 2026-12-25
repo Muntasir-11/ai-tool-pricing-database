@@ -19,6 +19,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.23054248"
     description: "Version 0.1.0"
+  - type: doi
+    value: "10.5281/zenodo.25635578"
+    description: "Version 0.3.0"
 abstract: "Open, source-linked pricing data for AI tools. Every row records the vendor page it was read from and the date it was last checked; prices a vendor does not publish clearly are left blank. Rows are read by the AI Hustle World team using automated tools, not hand-checked one by one."
 keywords:
   - AI tools

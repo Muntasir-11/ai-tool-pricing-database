@@ -171,7 +171,7 @@ The data is released under [CC BY 4.0](LICENSE): you may copy, share and build o
 
 Use the "Cite this repository" button on GitHub for a formatted citation.
 
-Each release is archived on Zenodo. To cite the dataset in general, use DOI [10.5281/zenodo.23054247](https://doi.org/10.5281/zenodo.23054247), which always resolves to the latest version. To cite the exact data you used, use that release's own DOI; v0.1.0 is [10.5281/zenodo.23054248](https://doi.org/10.5281/zenodo.23054248). DOIs for later releases are added here once Zenodo archives them.
+Each release is archived on Zenodo. To cite the dataset in general, use DOI [10.5281/zenodo.23054247](https://doi.org/10.5281/zenodo.23054247), which always resolves to the latest version. To cite the exact data you used, use that release's own DOI; v0.3.0 is [10.5281/zenodo.25635578](https://doi.org/10.5281/zenodo.25635578) and v0.1.0 is [10.5281/zenodo.23054248](https://doi.org/10.5281/zenodo.23054248). Version 0.2.0 was not released separately. DOIs for later releases are added here once Zenodo archives them.
 
 ## Reporting a problem
 
